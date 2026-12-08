@@ -4,7 +4,7 @@
 
 **Create and share custom icon packs for [Creed Music](PASTE_YOUR_CREED_MUSIC_URL_HERE) without writing a single line of code.**
 
-**[Creed Music App](PASTE_YOUR_CREED_MUSIC_URL_HERE)** • **[Icon Reference](#icon-reference)** • **[Design Guidelines](#design-guidelines)** • **[License](#license)**
+**[Creed Music App](https://github.com/Switchlanez08/Creed-Music)** • **[Icon Reference](#icon-reference)** • **[Design Guidelines](#design-guidelines)** • **[License](#license)**
 
 
 </div>
