@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Creed Music Modern Icons</string>
+    <string name="label_spatial_audio">Dolby Atmos</string>
+    <string name="label_lossless">Lossless</string>
+    <string name="label_hires_lossless">Hi-Res Lossless</string>
+</resources>
